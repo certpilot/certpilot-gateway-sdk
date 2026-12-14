@@ -12,7 +12,7 @@ module github.com/certpilot/certpilot-gateway-sdk
 go 1.26.11
 
 require (
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
